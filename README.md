@@ -3,9 +3,7 @@
 # Euler–Lagrange Mechanics
 ### Principio variacional y dinámica analítica
 
-[![Objetivo](https://img.shields.io/badge/Documentacion-objetivo-005596?style=for-the-badge)](GOAL.md)
-[![Plan](https://img.shields.io/badge/Ruta-desarrollo-479A5F?style=for-the-badge)](PLAN.md)
-[![Estado](https://img.shields.io/badge/Estado-En_desarrollo-64748B?style=for-the-badge)](PLAN.md)
+![Documentación: Objetivo; Ruta: Desarrollo; Estado: En desarrollo](docs/visual/project-badges.svg)
 
 [Atlas de ingeniería](https://github.com/alonsoalvaradohr/engineering-visual-atlas) · [Objetivo](GOAL.md) · [Plan](PLAN.md)
 
